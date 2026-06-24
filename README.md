@@ -176,11 +176,9 @@ RESUME_UPLOAD_PATH=./uploads
 
 ## 🙋 Author
 
-**Interview Intelligence** developed by [Your Name]
+**Interview Intelligence** developed by [Shubham Singh]
 
-- GitHub: https://github.com/your-username
-- LinkedIn: https://www.linkedin.com/in/your-profile
-
+- GitHub: https://github.com/shubhamsingh46
 ---
 
 Thank you for reviewing Interview Intelligence. This repository demonstrates a strong combination of AI integration, interview preparation automation, and secure full-stack development.
